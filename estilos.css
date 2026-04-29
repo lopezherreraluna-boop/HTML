@@ -1,0 +1,27 @@
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16xp;
+    color: darkblue;
+    margin: 5px 15px 5px 15px; /*arriba, derecha,abajo,izquierda*/
+    padding: 0; /*distancia entre el texto entre borde superior e inferior*/
+    background-color: blueviolet;
+}
+
+/*color a h1,2,3,4,5 y 6*/
+h1, h2, h3, h4, h5, h6 {
+    color:rgb(255, 255, 255); 
+    font-weight: bold;
+    text-align: center;
+}
+
+#LUNA {
+    background-color: deeppink;
+} 
+
+#sobremi {
+    background-color: darksalmon;
+}
+   
+
+
+/*en tamaño de foto. solo haria falta poner 1 porque se cambia solo*/
